@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0"
+             xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+
+    <persistence-unit name="emailListPU"
+                      transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <exclude-unlisted-classes>false</exclude-unlisted-classes>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:postgresql://ep-sweet-credit-awyptl5r-pooler.c-12.us-east-1.aws.neon.tech/JPADatabase?sslmode=require&amp;channel_binding=require"/>
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="org.postgresql.Driver"/>
+            <property name="jakarta.persistence.jdbc.user"
+                      value="neondb_owner"/>
+            <property name="jakarta.persistence.jdbc.password"
+                      value="npg_K4iuk0zCXtEp"/>
+            <property name="jakarta.persistence.schema-generation.database.action"
+                      value="create"/>
+            <property name="eclipselink.connection-pool.default.initial" value="2"/>
+            <property name="eclipselink.connection-pool.default.min" value="2"/>
+            <property name="eclipselink.connection-pool.default.max" value="10"/>
+        </properties>
+    </persistence-unit>
+</persistence>
